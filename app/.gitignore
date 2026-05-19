@@ -1,0 +1,57 @@
+# Gradle
+.gradle/
+build/
+
+# Local configuration
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APK / AAB files
+*.apk
+*.aab
+
+# Log files
+*.log
+
+# Kotlin
+*.class
+
+# Navigation temp files
+.navigation/
+
+# Android Studio temp files
+*.hprof
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated folders
+/app/build/
+/app/release/
+/app/debug/
+
+# Room database generated implementations
+# (Optional: usually generated automatically)
+# app/src/main/java/com/nammamistri/data/*_Impl.java
+
+# Firebase / Secrets
+google-services.json
+*.jks
+*.keystore
+.env
+
+# Kotlin metadata
+.kotlin/
+
+# Temporary files
+tmp/
+temp/
